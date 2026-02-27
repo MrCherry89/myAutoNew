@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <title>MyAuto</title>
+    <link rel="stylesheet" 
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+
+    <header class="header">
+      <div class="wrapper">
+        <div class="header-info">
+          <a href="index.html" class="logo">
+            <img src="img/logo.svg" alt="">
+          </a>
+          <div class="form-wrap">
+            <form>
+              <input type="text" placeholder="Введите VIN, номер или название детали">
+              <button type="button" class="search-btn">
+                <img src="img/search-icon.svg" alt="">
+              </button>
+            </form>
+            <div class="form-hide-content">
+              <div class="top-line">
+                <div class="checkbox-wrap">
+                  <label>
+                    <input type="checkbox" />
+                    <span></span>
+                    Искать детали для авто из гаража
+                  </label>
+                </div>
+                <span class="marka">INFINITI QX70/FX</span>
+              </div>
+              <div class="info">
+                <div class="info-line">
+                  <img src="img/clock-icon.svg" alt="">
+                  <b>055785215</b>
+                  <span>INFINITI</span>
+                </div>
+                <div class="info-line">
+                  <img src="img/clock-icon.svg" alt="">
+                  <b>055785215</b>
+                  <span>INFINITI</span>
+                </div>
+                <div class="info-line">
+                  <img src="img/clock-icon.svg" alt="">
+                  <b>055785215</b>
+                  <span>INFINITI</span>
+                </div>
+                <div class="info-line">
+                  <img src="img/clock-icon.svg" alt="">
+                  <b>055785215</b>
+                  <span>INFINITI</span>
+                </div>
+                <div class="info2-line">
+                  <div class="img-wrap">
+                    <img src="img/form-info-img.png" alt="">
+                  </div>
+                  <div class="texts">
+                    <b>INFINITI 055785215</b>
+                    <span>Тормозные колодки (задний мост)</span>
+                  </div>
+                  <span class="price">3000 AMD</span>
+                </div>
+                <div class="info2-line">
+                  <div class="img-wrap">
+                    <img src="img/form-info-img.png" alt="">
+                  </div>
+                  <div class="texts">
+                    <b>INFINITI 055785215</b>
+                    <span>Тормозные колодки (задний мост)</span>
+                  </div>
+                  <span class="price">3000 AMD</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="sign-in-wrap">
+            <a href="#">Вход</a>
+            <span>/</span>
+            <a href="#">Регистрация</a>
+          </div> -->
+          <div class="icons-wrap">
+            <div class="basket">
+              <div class="icon">
+                <img src="img/header-icon1.svg" alt="">
+                <span class="count">3</span>
+              </div>
+              <div class="basket-info-hide">
+                <a href="#">
+                  <img src="img/basket-info-icon1.svg" alt="">
+                  Личные данные
+                </a>
+                <a href="#">
+                  <img src="img/basket-info-icon2.svg" alt="">
+                  Мои объявления
+                </a>
+                <a href="#">
+                  <img src="img/basket-info-icon3.svg" alt="">
+                  Мои заказы
+                </a>
+                <a href="#">
+                  <img src="img/basket-info-icon4.svg" alt="">
+                  Избранное
+                </a>
+                <a href="#">
+                  <img src="img/basket-info-icon5.svg" alt="">
+                  пароль
+                </a>
+                <a href="#">
+                  <img src="img/basket-info-icon6.svg" alt="">
+                  История заказов
+                </a>
+              </div>
+            </div>
+            <div class="user">
+              <div class="icon">
+                <img src="img/header-icon2.svg" alt="">
+              </div>
+            </div>
+            <div class="cars">
+              <div class="icon">
+                <img src="img/header-icon3.svg" alt="">
+              </div>
+              <div class="cars-info-hide">
+                Добавьте автомобили в свой гараж, 
+                чтобы быстро найти нужные детали.
+              </div>
+            </div>
+            <div class="add">
+              <div class="icon">
+                <img src="img/header-icon4.svg" alt="">
+              </div>
+              <div class="add-info-hide">
+                <div class="add-info add-info1">
+                  <b>Добавить автомобиль</b>
+                  <input type="text" placeholder="VIN-номер, код или номер кузова">
+                  <button class="red-btn">Добавить</button>
+                </div>
+                <!-- <div class="add-info add-info2">
+                  <b>Авто не нашлось</b>
+                  <a href="#" class="border-btn"> < Назад</a>
+                </div>
+                <div class="add-info add-info3">
+                  <div class="add-cars">
+                    <div class="add-car">
+                      <div class="icon">
+                        <img src="img/car-small-icon.svg" alt="">
+                      </div>
+                      <div class="texts">
+                        <b>INFINITI QX70/FX</b>
+                        <span>4Y1SL65848Z411439</span>
+                      </div>
+                    </div>
+                    <div class="add-car">
+                      <div class="icon">
+                        <img src="img/car-small-icon.svg" alt="">
+                      </div>
+                      <div class="texts">
+                        <b>TOYOTA LAND CRUISER</b>
+                        <span>4Y1SL65848Z814755</span>
+                      </div>
+                    </div>
+                  </div>
+                  <button class="red-btn">Добавить</button>
+                </div> -->
+              </div>
+            </div>
+          </div>
+          <select>
+            <option value="1">РУ</option>
+            <option value="2">EN</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <div class="banner">
+      <div class="wrapper">
+        <h1>Запчасти <span class="red-text">в наличи</span></h1>
+      </div>
+    </div>
+
+    <div class="spares">
+      <div class="wrapper">
+        <h2>Каталог запчасти</h2>
+        <div class="spares-items">
+          <a href="#" class="spares-item">
+            <img src="img/spares-img1.png" alt="">
+            <span> Легковые </span>
+          </a>
+          <a href="#" class="spares-item">
+            <img src="img/spares-img2.png" alt="">
+            <span> Грузовые </span>
+          </a>
+          <a href="#" class="spares-item">
+            <img src="img/spares-img3.png" alt="">
+           <span>  Мототехника </span>
+          </a>
+          <a href="#" class="spares-item">
+            <img src="img/spares-img4.png" alt="">
+            <span> Масла</span>
+          </a>
+          <a href="#" class="spares-item">
+            <img src="img/spares-img5.png" alt="">
+            <span> Аксессуары</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="popular-brands">
+      <div class="wrapper">
+        <h2>Популярные марки</h2>
+        <div class="brands-items">
+          <a href="#" class="brands-item">
+            <img src="img/brands-img1.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img2.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img3.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img4.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img5.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img6.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img7.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img8.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img9.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img10.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img11.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img12.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img13.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img14.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img15.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img16.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img17.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img18.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img19.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img20.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img21.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img22.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img23.png" alt="">
+          </a>
+          <a href="#" class="brands-item">
+            <img src="img/brands-img24.png" alt="">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="popular-products">
+      <div class="wrapper">
+        <h2>Популярные товары</h2>
+        <div class="products-items">
+          <div class="products-item">
+            <span class="persent">-20%</span>
+            <div class="favorite-icon">
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <a href="#" class="img-wrap">
+              <img src="img/product-img.png" alt="">
+            </a>
+            <a href="#" class="name">Teboil Gold L 5W-30, 4л. </a>
+            <span class="price">3000 AMD</span>
+            <a href="#" class="red-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Добавить в корзину
+            </a>
+          </div>
+          <div class="products-item">
+            <span class="persent">-20%</span>
+            <div class="favorite-icon">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <a href="#" class="img-wrap">
+              <img src="img/product-img.png" alt="">
+            </a>
+            <a href="#" class="name">Teboil Gold L 5W-30, 4л. </a>
+            <span class="price">3000 AMD</span>
+            <a href="#" class="red-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Добавить в корзину
+            </a>
+          </div>
+          <div class="products-item">
+            <span class="persent">-20%</span>
+            <div class="favorite-icon">
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <a href="#" class="img-wrap">
+              <img src="img/product-img.png" alt="">
+            </a>
+            <a href="#" class="name">Teboil Gold L 5W-30, 4л. </a>
+            <span class="price">3000 AMD</span>
+            <a href="#" class="red-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Добавить в корзину
+            </a>
+          </div>
+          <div class="products-item">
+            <span class="persent">-20%</span>
+            <div class="favorite-icon">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <a href="#" class="img-wrap">
+              <img src="img/product-img.png" alt="">
+            </a>
+            <a href="#" class="name">Teboil Gold L 5W-30, 4л. </a>
+            <span class="price">3000 AMD</span>
+            <a href="#" class="red-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Добавить в корзину
+            </a>
+          </div>
+          <div class="products-item">
+            <span class="persent">-20%</span>
+            <div class="favorite-icon">
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <a href="#" class="img-wrap">
+              <img src="img/product-img.png" alt="">
+            </a>
+            <a href="#" class="name">Teboil Gold L 5W-30, 4л. </a>
+            <span class="price">3000 AMD</span>
+            <a href="#" class="red-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Добавить в корзину
+            </a>
+          </div>
+          <div class="products-item">
+            <span class="persent">-20%</span>
+            <div class="favorite-icon">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <a href="#" class="img-wrap">
+              <img src="img/product-img.png" alt="">
+            </a>
+            <a href="#" class="name">Teboil Gold L 5W-30, 4л. </a>
+            <span class="price">3000 AMD</span>
+            <a href="#" class="red-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Добавить в корзину
+            </a>
+          </div>
+          <div class="products-item">
+            <span class="persent">-20%</span>
+            <div class="favorite-icon">
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <a href="#" class="img-wrap">
+              <img src="img/product-img.png" alt="">
+            </a>
+            <a href="#" class="name">Teboil Gold L 5W-30, 4л. </a>
+            <span class="price">3000 AMD</span>
+            <a href="#" class="red-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Добавить в корзину
+            </a>
+          </div>
+          <div class="products-item">
+            <span class="persent">-20%</span>
+            <div class="favorite-icon">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <a href="#" class="img-wrap">
+              <img src="img/product-img.png" alt="">
+            </a>
+            <a href="#" class="name">Teboil Gold L 5W-30, 4л. </a>
+            <span class="price">3000 AMD</span>
+            <a href="#" class="red-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Добавить в корзину
+            </a>
+          </div>
+          <div class="products-item">
+            <span class="persent">-20%</span>
+            <div class="favorite-icon">
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <a href="#" class="img-wrap">
+              <img src="img/product-img.png" alt="">
+            </a>
+            <a href="#" class="name">Teboil Gold L 5W-30, 4л. </a>
+            <span class="price">3000 AMD</span>
+            <a href="#" class="red-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Добавить в корзину
+            </a>
+          </div>
+          <div class="products-item">
+            <span class="persent">-20%</span>
+            <div class="favorite-icon">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <a href="#" class="img-wrap">
+              <img src="img/product-img.png" alt="">
+            </a>
+            <a href="#" class="name">Teboil Gold L 5W-30, 4л. </a>
+            <span class="price">3000 AMD</span>
+            <a href="#" class="red-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Добавить в корзину
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="wrapper">
+        <div class="footer-info">
+          <img src="img/footer-logo.png" alt="" class="footer-logo">
+          <div class="footer-links">
+            <a href="#">О компании</a>
+            <a href="#">Контакты</a>
+          </div>
+          <div class="footer-links">
+            <a href="#">Как пользоваться каталогом</a>
+            <a href="#">Как сделать заказ</a>
+            <a href="#">Условия и сроки доставки</a>
+            <a href="#">Партнерам</a>
+          </div>
+          <div class="footer-contacts">
+            <a href="tel:+37411330222" class="phone">+374 11-330-222</a>
+            <span class="address">
+              г. Ереван, 0019, Айгедзор 5
+            </span>
+          </div>
+        </div>
+        <p class="copyright">
+          myauto.am &copy;2024. Все права защищены. 
+        </p>
+      </div>
+    </footer>
+
+
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
